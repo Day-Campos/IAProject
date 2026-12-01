@@ -1,0 +1,12 @@
+ALCANCE
+Proyecto de QA de SCTR (Plataforma digital para seguro complementario del trabajado). 1 persona,
+15 h por semana, 12 semanas (hasta el 13/02): 180 h.
+Alcance:
+- Estrategia QE basada en riesgo
+- Casos con IA (20 HU, ~100 casos; Mixta/Salud/Pension y las periodicidades son variantes dentro de los 3 flujos): login, consulta (búsqueda) de pólizas, creacion de cotizacion (Mixta, Salud, Pension), creacion de emision (Mensual, bimestral, trimestral, semestral, anual)
+- Automatización UI Web con Playwright
+- Automatización API (solo si hay acceso a la API de SCTR; si no, sus horas pasan a UI)
+- Pruebas visuales de 3 pantallas clave (SUPUESTO: una por flujo) y accesibilidad básica
+- Pipeline en GitHub Actions con quality gates
+- Agente IA: generación de casos, análisis de defectos, mantenimiento de scripts y validación de resultados
+- Informe y presentación final
