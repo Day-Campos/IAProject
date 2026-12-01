@@ -24,7 +24,7 @@ Cuatro métricas para tomar decisiones, no para decorar un informe. Cada una dic
 | Campo | Contenido |
 |---|---|
 | **Fórmula** | **SPI = EV / PV**. **EV** (valor ganado) = Σ (E de cada actividad de nivel 3 terminada), en horas. Regla 0/100: una actividad cuenta completa solo si está terminada (SUPUESTO, evita estimar «% de avance»). **PV** (valor planificado) = horas que el cronograma dice que debían estar hechas a la fecha de corte. |
-| **Fuente** | EV: lista de actividades del WBS ([wbs.md](wbs.md)) marcadas como terminadas, el avance se registra en una lista de tareas dentro de cada issue de nivel 2 (#1 a #9), con una casilla por actividad de nivel 3. {PENDIENTE}: agregar esas casillas a los issues. PV: cronograma de [wbs.md](wbs.md) (3 h/día laborable). |
+| **Fuente** | EV: lista de actividades del WBS ([wbs.md](wbs.md)) marcadas como terminadas, el avance se registra en una lista de tareas dentro de cada issue de nivel 2 (#1 a #9), con una casilla por actividad de nivel 3 (26 casillas en total, ya creadas). Se marca solo al terminar la actividad. PV: cronograma de [wbs.md](wbs.md) (3 h/día laborable). |
 | **Frecuencia** | Semanal (viernes). |
 | **Umbral** | **Verde** SPI ≥ 0,9 (SUPUESTO). **Amarillo** 0,8 ≤ SPI < 0,9 (SUPUESTO). **Rojo** SPI < 0,8 en **dos** revisiones semanales seguidas (umbral de [plan.md](plan.md) y alerta de R1). |
 | **Decisión que habilita** | **Verde:** seguir. **Amarillo:** reordenar usando las holguras del WBS (3.2 API con 25,67 h y 5.1 Agente IA con 27,33 h pueden esperar; 3.3 solo tiene 2,67 h). **Rojo:** replantear el alcance: mover las 17 h de 3.2 API a UI o recortarla, y comunicar el cambio. No se agregan pruebas nuevas hasta volver a ≥ 0,9. |
