@@ -1,10 +1,20 @@
-# IAProject · QE con IA para SCTR (Seguros)
+# Implementación de una estrategia integral de aseguramiento de calidad para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
 
-Proyecto final del curso *AI Powered Quality Engineering* (UTEC Posgrado). Propuesta de aseguramiento de calidad con IA para **SCTR**, una aplicación web en Angular del área de Seguros (usuario: Comercial).
+Repositorio: `IAProject`. Proyecto final del curso *AI Powered Quality Engineering* (UTEC Posgrado). Propuesta de aseguramiento de calidad con IA para **SCTR**, una aplicación web en Angular del área de Seguros (usuario: Comercial).
 
 - **Integrante:** Dayhanna Campos (proyecto individual, SUPUESTO).
 - **IA permitida:** Claude Code y GitHub Copilot.
 - **Datos:** solo sintéticos o anonimizados. Nunca datos reales de clientes ni secretos.
+
+## Por qué se llama así
+
+| Parte del nombre | Qué cubre en el proyecto |
+|---|---|
+| **Estrategia integral de aseguramiento de calidad** | Estrategia QE basada en riesgo (diseño, ejecución, automatización y control), no pruebas sueltas. Ver [plan.md](plan.md) y [riesgos.md](riesgos.md). |
+| **Cotización y emisión de SCTR** | Los dos flujos críticos donde nace la póliza. La consulta de pólizas, el tercer flujo, completa el ciclo. |
+| **Pruebas funcionales** | ~100 casos derivados de 20 HU, con IA y revisión humana. |
+| **Automatización** | 60 casos con Playwright + TypeScript, ejecutados en GitHub Actions con quality gates. |
+| **Medición del rendimiento** | SPI, CPI, flakiness y cobertura, que miden el desempeño del proyecto y de la automatización (ver [metricas.md](metricas.md)). Las pruebas de carga o performance de la aplicación quedan fuera de alcance. |
 
 ## Problema y meta
 
