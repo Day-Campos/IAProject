@@ -1,5 +1,7 @@
 # One-page test plan · SCTR (Seguros, web Angular, usuario Comercial)
 
+**Proyecto:** Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
+
 | **Sección** | **Contenido** |
 |---|---|
 | **Alcance** | **Entra:** flujos críticos (1) cotización de pólizas, (2) emisión de pólizas, (3) consulta de pólizas, incluyendo la autenticación necesaria para acceder a ellos. Ámbito: 20 HU, ~100 casos (20 HU × 5 casos/HU). **No entra:** otros módulos de SCTR, pruebas de carga/performance (SUPUESTO: no se pidieron en la propuesta), datos reales de clientes, producción. |

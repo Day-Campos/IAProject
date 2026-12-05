@@ -1,5 +1,7 @@
 # Reporte de estado · Semana 4 · SCTR (Seguros, web Angular)
 
+**Proyecto:** Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
+
 > **SIMULACIÓN.** Corte: viernes 18/12/2026 (fin de la semana 4). Las actividades terminadas y las horas reales (AC) son **hipotéticas (SUPUESTO)**: no son datos reales del proyecto. Sirve para ensayar el reporte con [wbs.md](wbs.md) y los umbrales de [metricas.md](metricas.md).
 
 ## Para gerencia

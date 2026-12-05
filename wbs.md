@@ -1,5 +1,7 @@
 # WBS y cronograma · SCTR (Seguros, web Angular)
 
+**Proyecto:** Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
+
 **Bases del cálculo**
 - **E (h):** horas esperadas de `estimacion.xlsx`, hoja «PERT proyecto», con E = (O + 4M + P) / 6. Los niveles 1 y 2 son los de la hoja. El nivel 3 es un reparto SUPUESTO que suma exactamente el E de su actividad (el Excel no llega a ese detalle).
 - **Capacidad:** 15 h/sem × 12 sem = 180 h. Equivale a 3 h por día laborable (15 / 5).

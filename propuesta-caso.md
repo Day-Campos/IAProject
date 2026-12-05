@@ -1,5 +1,7 @@
 # Propuesta del caso del proyecto final (1 página) · entrega 16/11
 
+**Proyecto:** Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
+
 | **Campo**                         | **Respuesta**                                                                                                                                                          |
 | --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Alumno                                  | Dayhanna Campos                                                                                                                                                              |

@@ -1,4 +1,5 @@
 ALCANCE
+Proyecto: Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
 Proyecto de QA de SCTR (Plataforma digital para seguro complementario del trabajado). 1 persona,
 15 h por semana, 12 semanas (hasta el 13/02): 180 h.
 Alcance:

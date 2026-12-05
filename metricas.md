@@ -1,5 +1,7 @@
 # Métricas del proyecto · SCTR (Seguros, web Angular)
 
+**Proyecto:** Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
+
 Cuatro métricas para tomar decisiones, no para decorar un informe. Cada una dice qué se mide, de dónde sale el dato, cada cuánto se mira, cuándo se dispara una alerta y **qué se hace** cuando se dispara.
 
 **Bases**

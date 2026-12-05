@@ -2,6 +2,7 @@
 
 ## Caso
 
+- Título del proyecto: Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
 - Sistema bajo prueba: SCTR (área Seguros), aplicación web en Angular · usuarios: Comercial. Acceso a ambientes QA y Staging.
 - Problema de calidad: automatización inestable, fallos de renderizado y detección tardía de errores funcionales y de autenticación. Meta: reducir 30% el tiempo de diseño y mantenimiento de pruebas y aumentar la cobertura.
 - Flujos críticos: (1) cotización de pólizas, (2) emisión de pólizas, (3) consulta de pólizas.

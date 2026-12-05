@@ -1,5 +1,7 @@
 # Registro de riesgos · SCTR (Seguros, web Angular)
 
+**Proyecto:** Implementación de una estrategia integral de aseguramiento de calidad basada en agentes de inteligencia artificial para los procesos de cotización y emisión de SCTR mediante pruebas funcionales, automatización y medición del rendimiento
+
 Escala 1 a 5. Ordenado por P×I (de mayor a menor). Revisar cada semana.
 
 - **P** = probabilidad, **I** = impacto, **P×I** = severidad (máximo 25). Los valores de P e I son SUPUESTO (juicio propuesto, sin histórico de SCTR): ajústalos con tu experiencia.
